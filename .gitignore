@@ -1,1 +1,20 @@
-data/
+# Données volumineuses
+source/airline.parquet
+source/*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+pipeline/logs/
+*.log.txt
+
+# Docker volumes
+hadoop_namenode/
+hadoop_datanode/
+
+# Mac
+.DS_Store
